@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form1</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <form>
+      <h1><span>Re</span>gistration</h1>
+      <table>
+        <tr>
+          <th>
+            <label for="fullname">Full Name</label><br /><br />
+            <input type="text" id="fullname" placeholder="Enter your name" />
+          </th>
+          <th>
+            <label for="username">Username</label><br /><br />
+            <input
+              type="text"
+              id="username"
+              placeholder="Enter your username"
+            />
+          </th>
+        </tr>
+      </table>
+      <table>
+        <tr>
+          <th>
+            <label for="email">Email</label><br /><br />
+            <input type="email" id="emil" placeholder="Enter your email" />
+          </th>
+          <th>
+            <label for="phone">Phone Number</label><br /><br />
+            <input type="text" id="phone" placeholder="Enter your number" />
+          </th>
+        </tr>
+      </table>
+      <table>
+        <tr>
+          <th>
+            <label for="password">Password</label><br /><br />
+            <input
+              type="password"
+              id="password"
+              placeholder="Enter your pasword"
+            />
+          </th>
+          <th>
+            <label for="cpassword">Confirm Password</label><br /><br />
+            <input
+              type="password"
+              id="cpassword"
+              placeholder="Confirm your password"
+            />
+          </th>
+        </tr>
+      </table>
+      <table>
+        <tr>
+          <th>
+            <label class="gender">Gender</label><br><br>
+            <div class="gender-options">
+              <input class="radio" type="radio" name="gender" id="male">
+              <label class="glabel" for="male">Male</label>
+          
+              <input class="radio" type="radio" name="gender" id="female">
+              <label class="glabel" for="female">Female</label>
+          
+              <input class="radio" type="radio" name="gender" id="not">
+              <label class="glabel" for="not">Prefer not to say</label>
+            </div>
+          </th>
+          
+              </tr>
+            </table>
+          </th>
+          <p><button>Register</button></p>
+    </form>
+  </body>
+</html>
